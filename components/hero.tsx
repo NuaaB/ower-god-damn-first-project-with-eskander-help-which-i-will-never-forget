@@ -39,7 +39,7 @@ export function Hero() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Button
             size="lg"
-            className="bg-accent text-accent-foreground hover:bg-gold-light font-semibold text-base px-8 py-6"
+            className="bg-accent text-black hover:bg-gold-light font-semibold text-base px-8 py-6"
           >
             استكشف خدماتنا
             <ChevronLeft className="h-5 w-5 mr-2" />
@@ -47,7 +47,7 @@ export function Hero() {
           <Button
             size="lg"
             variant="outline"
-            className="border-cream/30 text-cream hover:bg-cream/10 font-semibold text-base px-8 py-6"
+            className="border-cream/30 text-black hover:bg-cream/10 font-semibold text-base px-8 py-6"
           >
             تواصل معنا
           </Button>
